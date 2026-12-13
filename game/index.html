@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gloambound — a lantern-lit roguelike deckbuilder</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #070b16;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+      radial-gradient(1100px 620px at 50% 38%, #1a2745 0%, #0d1526 55%, #05080f 100%);
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  #game {
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(255, 200, 110, 0.25);
+    background: #101a30;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Gloambound game canvas"></canvas>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
